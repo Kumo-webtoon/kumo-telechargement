@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kumo — traduisez vos mangas et webtoons, bulles comprises</title>
+  <meta name="description" content="Kumo détecte le texte de vos mangas, manhwas et webtoons, l'efface proprement, le traduit et le relettre. Logiciel pour Windows, essai gratuit.">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="./"><img src="img/logo.png" alt="">Kumo</a>
+      <nav>
+        <a href="#fonctions">Fonctions</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#questions">Questions</a>
+        <a class="keep" href="#telecharger">Télécharger</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div>
+        <h1>Vos chapitres traduits,<br><span>bulles comprises.</span></h1>
+        <p class="lead">Importez un manga, un manhwa ou un webtoon : Kumo repère le texte, l'efface proprement, le traduit en suivant votre glossaire et le relettre dans les bulles. Vous gardez la main sur chaque réplique avant l'export.</p>
+        <p style="margin-top:28px" id="telecharger">
+          <a class="btn" href="https://github.com/mahmouhbilal13-blip/kumo-telechargement/releases/latest/download/Kumo-Setup.exe">⬇ Télécharger Kumo pour Windows</a>
+        </p>
+        <p class="small">Windows 10 ou 11, 64 bits · environ 110 Mo · essai gratuit de 20 pages par mois</p>
+      </div>
+      <img class="shot" src="img/capture-accueil.png" alt="L'écran d'accueil de Kumo : choix entre manga et webtoon, import d'un chapitre et choix des langues.">
+    </div>
+
+    <section id="fonctions">
+      <h2>Tout le travail d'un chapitre, au même endroit</h2>
+      <p class="sub">Les images restent sur votre PC : la lecture du texte et le nettoyage se font sur votre ordinateur.</p>
+      <div class="grid">
+        <div class="card"><h3>Détection et lecture</h3><p>Bulles, récitatifs et onomatopées sont repérés et lus en japonais, coréen, chinois ou anglais.</p></div>
+        <div class="card"><h3>Nettoyage</h3><p>Le texte d'origine est effacé, et les dégradés et les décors derrière sont reconstruits.</p></div>
+        <div class="card"><h3>Traduction</h3><p>Moteurs gratuits, IA locale avec Ollama, ou Claude avec votre propre clé. Votre glossaire de série est respecté.</p></div>
+        <div class="card"><h3>Retouche et export</h3><p>Corrigez, déplacez, changez de police, puis exportez en pleine résolution, en PDF ou en Photoshop à calques.</p></div>
+        <div class="card"><h3>Webtoons</h3><p>Les longues bandes verticales sont recoupées dans les gouttières, sans jamais couper une bulle.</p></div>
+        <div class="card"><h3>Équipes de scan</h3><p>Un espace partagé jusqu'à 10 personnes, avec les mêmes glossaires et les mêmes polices.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Comment ça marche</h2>
+      <p class="sub">Comptez cinq minutes entre le téléchargement et votre premier chapitre traduit.</p>
+      <div class="grid">
+        <div class="card"><div class="num">1</div><h3>Installez Kumo</h3><p>Téléchargez l'installateur et lancez-le. Aucun droit d'administrateur n'est demandé.</p></div>
+        <div class="card"><div class="num">2</div><h3>Créez votre compte</h3><p>Une adresse e-mail et un mot de passe, puis le code à 6 chiffres reçu par e-mail.</p></div>
+        <div class="card"><div class="num">3</div><h3>Importez un chapitre</h3><p>Glissez vos images, un ZIP ou un CBZ, choisissez les langues, et Kumo s'occupe du reste.</p></div>
+      </div>
+    </section>
+
+    <section id="tarifs">
+      <h2>Tarifs</h2>
+      <p class="sub">Sans engagement : résiliable à tout moment depuis le logiciel. L'abonnement se prend dans Kumo, après la création du compte.</p>
+      <div class="grid">
+        <div class="card plan">
+          <h3>Essai gratuit</h3>
+          <div class="price">0 €</div>
+          <ul>
+            <li>20 pages traduites par mois</li>
+            <li>3 projets au plus</li>
+            <li class="no">Export Photoshop (.psd)</li>
+            <li class="no">IA : Ollama et Claude</li>
+            <li class="no">Vos propres polices</li>
+          </ul>
+        </div>
+        <div class="card plan">
+          <h3>Basique</h3>
+          <div class="price">29,99 € <small>/ mois</small></div>
+          <ul>
+            <li>1 500 pages traduites par mois</li>
+            <li>Export Photoshop (.psd) à calques</li>
+            <li class="no">IA : Ollama et Claude</li>
+            <li class="no">Vos propres polices</li>
+            <li class="no">Plusieurs webtoons à la suite</li>
+          </ul>
+        </div>
+        <div class="card plan best">
+          <span class="tag">Conseillé</span>
+          <h3 style="margin-top:8px">Pro</h3>
+          <div class="price">39,99 € <small>/ mois</small></div>
+          <ul>
+            <li>4 000 pages traduites par mois</li>
+            <li>Export Photoshop (.psd) à calques</li>
+            <li>IA : Ollama, et Claude avec votre clé</li>
+            <li>Vos propres polices</li>
+            <li>Plusieurs webtoons à la suite</li>
+          </ul>
+        </div>
+        <div class="card plan">
+          <h3>Équipe de scan</h3>
+          <div class="price">99,99 € <small>/ mois</small></div>
+          <ul>
+            <li>15 000 pages traduites par mois</li>
+            <li>Tout ce que contient Pro</li>
+            <li>Espace partagé jusqu'à 10 personnes</li>
+          </ul>
+        </div>
+      </div>
+      <p class="small" style="text-align:center;margin-top:16px">Prix TTC. <span class="todo">[TVA non applicable, article 293 B du CGI : à garder si vous êtes en franchise de TVA]</span></p>
+    </section>
+
+    <section id="questions">
+      <h2>Questions fréquentes</h2>
+      <p class="sub">&nbsp;</p>
+      <details><summary>Windows affiche « Windows a protégé votre ordinateur ». C'est normal ?</summary>
+        <p>Oui : Kumo est un nouveau logiciel, que Windows ne connaît pas encore. Cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ».</p></details>
+      <details><summary>Mes chapitres sont-ils envoyés sur Internet ?</summary>
+        <p>La lecture du texte et le nettoyage des images se font sur votre PC. Seul le texte à traduire part vers le moteur de traduction que vous choisissez (Google, MyMemory ou Claude). Avec Ollama, rien ne quitte votre ordinateur.</p></details>
+      <details><summary>Qu'est-ce que « Claude avec votre clé » ?</summary>
+        <p>Claude est l'IA d'Anthropic, la meilleure pour traduire en tenant compte de l'image. Vous créez votre propre clé sur console.anthropic.com et la collez dans Kumo : vos traductions Claude vous sont facturées directement par Anthropic, à l'usage.</p></details>
+      <details><summary>Et Ollama ?</summary>
+        <p>Ollama fait tourner une IA de traduction gratuite sur votre propre ordinateur, sans limite. Kumo contient un mode d'emploi pas à pas pour l'installer. Il faut un PC assez puissant (16 Go de mémoire vive conseillés).</p></details>
+      <details><summary>Quel PC faut-il ?</summary>
+        <p>Windows 10 ou 11 en 64 bits, avec 8 Go de mémoire vive conseillés. La lecture du texte prend quelques secondes par page sur un processeur moyen. Une connexion Internet est nécessaire pour le compte et les moteurs de traduction en ligne.</p></details>
+      <details><summary>Comment résilier ?</summary>
+        <p>Dans Kumo : Mon compte, puis « Factures, carte et résiliation ». L'abonnement s'arrête à la fin du mois déjà payé.</p></details>
+      <details><summary>Et sur Mac ?</summary>
+        <p>Pas pour l'instant : Kumo est disponible sur Windows uniquement.</p></details>
+    </section>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <a href="mentions-legales.html">Mentions légales</a>
+      <a href="cgv.html">Conditions générales de vente</a>
+      <a href="confidentialite.html">Confidentialité</a>
+      <a href="mailto:deuxun409@gmail.com">Contact</a>
+      <p>© 2026 Kumo</p>
+    </div>
+  </footer>
+</body>
+</html>
